@@ -2,8 +2,6 @@
 
 ## Lancer
 Ouvrir `index.html` dans un navigateur. Aucun serveur, aucune API, aucune dépendance.
-Pour l'intégrer au site principal : copier le dossier et ajouter
-`<a href="detective/index.html">Interrogatoire anti-IA</a>`.
 
 ## Architecture MVC
 - Modèles : `js/models/` (questions, analyse, état de la partie et verdict)
